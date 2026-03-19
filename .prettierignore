@@ -1,0 +1,5 @@
+build/
+assets/
+vendor/
+languages/*.json
+package-lock.json

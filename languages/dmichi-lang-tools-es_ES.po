@@ -1,0 +1,40 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: D'Michi Language Tools 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/dmichi-lang-tools\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-03-15T21:14:55+00:00\n"
+"PO-Revision-Date: 2026-03-15 16:18-0500\n"
+"Language: es_ES\n"
+"X-Generator: Poedit 3.8\n"
+"X-Domain: dmichi-lang-tools\n"
+
+#. Plugin Name of the plugin
+#: dmichi-lang-tools.php
+msgid "D'Michi Language Tools"
+msgstr "D'Michi Herramientas de Idioma"
+
+#. Description of the plugin
+#: dmichi-lang-tools.php
+msgid "Language tools for Polylang compatible with FSE. Includes alternative flags, menu language setter, and menu switching by language. Requires Polylang."
+msgstr "Herramientas de idioma para Polylang compatibles con FSE. Incluye banderas alternativas, establecimiento de idioma en menús y conmutador de menús según el idioma. Requiere Polylang."
+
+#. Author of the plugin
+#: dmichi-lang-tools.php
+msgid "D'Michi"
+msgstr "D'Michi"
+
+#. Author URI of the plugin
+#: dmichi-lang-tools.php
+msgid "https://www.dmichi.com/"
+msgstr "https://www.dmichi.com/"
+
+#: build/blocks/flags/block.json
+#: src/blocks/flags/block.json
+msgctxt "block title"
+msgid "Polylang Flags"
+msgstr "Banderas de Polylang"

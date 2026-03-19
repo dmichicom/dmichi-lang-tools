@@ -1,0 +1,19 @@
+# Node
+node_modules/
+
+# Composer
+vendor/
+
+# Build artifacts temporales
+build/
+
+# Logs
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/*
+!.vscode/settings.json
+.idea/

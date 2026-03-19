@@ -1,0 +1,57 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"version": "0.1.0",
+	"name": "dmichi/lang-tools-flags",
+	"title": "Polylang Flags",
+	"category": "widget",
+	"editorScript": "file:./index.js",
+	"style": "file:./style-index.css",
+	"render": "file:./render.php",
+	"textdomain": "dmichi-lang-tools",
+	"supports": {
+		"html": false
+	},
+	"attributes": {
+		"showNames": {
+			"type": "boolean",
+			"default": true
+		},
+		"showFlags": {
+			"type": "boolean",
+			"default": true
+		},
+		"hideCurrent": {
+			"type": "boolean",
+			"default": false
+		},
+		"useDropdown": {
+			"type": "boolean",
+			"default": false
+		},
+		"useFullNames": {
+			"type": "boolean",
+			"default": false
+		},
+		"flagType": {
+			"type": "string",
+			"default": "inline"
+		},
+		"flagSize": {
+			"type": "string",
+			"default": "md"
+		},
+		"alignment": {
+			"type": "string",
+			"default": "start"
+		},
+		"direction": {
+			"type": "string",
+			"default": "horizontal"
+		},
+		"spacing": {
+			"type": "string",
+			"default": "md"
+		}
+	}
+}
